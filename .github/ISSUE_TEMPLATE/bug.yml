@@ -1,0 +1,25 @@
+name: Fault report
+description: Report a function that does not operate correctly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not report a vulnerability here. Use the security policy.
+  - type: textarea
+    id: description
+    attributes: {label: Description, description: "What occurs, and what did you expect?"}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Steps to reproduce, placeholder: "1. Start ..."}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: Version, description: Commit or release}
+    validations: {required: true}
+  - type: input
+    id: environment
+    attributes: {label: Environment, description: "Board, operating system and toolchain"}
+  - type: textarea
+    id: log
+    attributes: {label: Log, description: Remove keys and personal data first, render: text}

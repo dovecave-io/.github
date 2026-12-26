@@ -1,0 +1,12 @@
+name: Proposal
+description: Propose a new function or a change
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: Problem, description: "Which task can you not do now?"}
+    validations: {required: true}
+  - type: textarea
+    id: solution
+    attributes: {label: Solution, description: "What do you propose?"}
+    validations: {required: true}
